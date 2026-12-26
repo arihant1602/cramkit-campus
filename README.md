@@ -2,7 +2,7 @@
 
 Room and cabin locations for VIT Vellore, read by the College Map on [CramKit](https://www.cramkit.space/dashboard/college-map). Not an official VIT source: check a cabin or its hours before relying on them.
 
-- `cabins.json`: teachers' cabins and open hours. `in` is the building's short name, and `room` is set when the room is in `rooms/`. No photos, emails or phone numbers.
+- `cabins.json`: teachers' cabins and open hours. `in` is the building's short name, and `room` is set when the room is in `rooms/`. `review` is the teacher's id in CramKit's Faculty Review. No photos, emails or phone numbers.
 - `rooms/sjt.json`, `rooms/tt.json`, `rooms/prp.json`: where each room is, floor by floor.
 
 ## Room files
